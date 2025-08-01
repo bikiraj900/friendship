@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Friendship Day</title>
+  <link rel="stylesheet" href="style.css">
+<style>
+   body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #f9d423, #ff4e50);
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.main-text {
+  font-size: 3rem;
+  animation: popUp 2s ease-in-out;
+}
+
+.sub-text {
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 30px;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  background: white;
+  color: #ff4e50;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #ffe;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  animation: fadeIn 2s;
+}
+
+@keyframes popUp {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+</style.
+</head>
+<body>
+  <div class="container">
+    <h1 class="main-text">Happy Friendship Day 💛</h1>
+    <p class="sub-text">To My Dearest Friend</p>
+    <button onclick="showMessage()">Click for a Surprise 🎁</button>
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js">function showMessage() {
+  const message = document.getElementById('message');
+  message.innerText = "Thank you for being the sunshine in my life ☀️\nYou're the best friend anyone could ask for!";
+}
+</script>
+</body>
+</html>
